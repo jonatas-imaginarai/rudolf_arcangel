@@ -12,7 +12,7 @@ export const Header = () => {
             <nav className="relative z-10 flex items-center justify-between px-10 py-5 border-b-4 border-s-4 border-e-4 border-black bg-white mx-16 rounded-b-md">
 
                 <div className="flex gap-6 font-medium">
-                    <Link smooth to="/#produtos">Productos</Link>
+                    <Link to="/#produtos">Productos</Link>
                     <Link to='/categorias'>Categorias</Link>
                 </div>
 

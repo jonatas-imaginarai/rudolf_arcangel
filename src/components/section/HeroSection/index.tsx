@@ -37,7 +37,7 @@ export const HeroSection: React.FC = () => {
 
                 {/* <Link to='' className>
                 </Link> */}
-                <Link id='productos' to='/#logoImg' className="mt-8 max-w-1/5 self-center bg-yellow-400 border-4 border-black px-6 py-3 rounded-md text-lg font-bold shadow-[6px_6px_0px_black] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none transition cursor-pointer">
+                <Link to='/productos' className="mt-8 max-w-1/5 self-center bg-yellow-400 border-4 border-black px-6 py-3 rounded-md text-lg font-bold shadow-[6px_6px_0px_black] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none transition cursor-pointer">
                 Ver Productos →
                 </Link>
 
@@ -54,9 +54,8 @@ export const HeroSection: React.FC = () => {
                         <div
                             key={product.id}
                             className={`
-              rounded-full border-4 border-black flex items-center justify-center
+              rounded-full w-40 h-40 border-4 border-black flex items-center justify-center
               bg-white
-              ${isCenter ? "w-52 h-52 bg-purple-500" : "w-40 h-40"}
               `}
                         >
                             <img
