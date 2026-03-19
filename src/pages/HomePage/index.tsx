@@ -1,6 +1,6 @@
 import { HeroSection } from "@/components/section/HeroSection"
 
-export const Home = () => {
+export const HomePage = () => {
     return (
         <div>
             <HeroSection />
