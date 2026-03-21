@@ -18,7 +18,7 @@ export const Header = () => {
                 </div>
 
                 <Link to='/'>
-                    <div id='logoImg' className="absolute left-1/2 -translate-x-1/2 text-xl font-black self-center hover:text-yellow-400 active:text-yellow-200 transition">
+                    <div id='logoImg' className="absolute left-1/2 -translate-x-1/2 text-xl font-black text-stone-700 self-center hover:text-yellow-400 active:text-yellow-200 transition">
                         Rudolf
                     </div>
                 </Link>

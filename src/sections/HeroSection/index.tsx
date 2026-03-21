@@ -4,7 +4,7 @@ import { Categories } from '../../components/Categories'
 
 export const HeroSection: React.FC = () => {
     return (
-        <section className="w-full bg-[#f7f4ef] absolute overflow-hidden">
+        <section className="w-full bg-[#f7f4ef] absolute overflow-hidden pb-12">
 
             {/* GRID BACKGROUND */}
             <div className="absolute inset-0 opacity-40 bg-[linear-gradient(#00000010_1px,transparent_1px),linear-gradient(90deg,#00000010_1px,transparent_1px)] bg-[size:32px_32px]" />
@@ -16,7 +16,7 @@ export const HeroSection: React.FC = () => {
                     Mercado Agroecológico
                 </p>
 
-                <h1 className="text-7xl md:text-8xl font-black text-[#3b1e1e] mt-2">
+                <h1 className="text-7xl md:text-8xl font-black text-stone-800 mt-2">
                     Rudolf
                 </h1>
 
